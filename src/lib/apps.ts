@@ -352,6 +352,7 @@ export const CATEGORIES: CategoryType[] = [
     'Travel',
     'Developer Tools',
     'Design',
+    'Games',
     'Video Editing',
     'Finance',
     'Health',

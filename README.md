@@ -147,7 +147,7 @@ Check out `dev/muhfajar.md` for a working example.
 
 ### Category Values
 
-`AI`, `Productivity`, `Travel`, `Developer Tools`, `Design`, `Finance`, `Health`, `Social`, `Entertainment`, `Education`, `Utilities`
+`AI`, `Productivity`, `Travel`, `Developer Tools`, `Design`, `Games`, `Finance`, `Health`, `Video Editing`, `Social`, `Entertainment`, `Education`, `Utilities`
 
 ## Frontmatter Reference
 
